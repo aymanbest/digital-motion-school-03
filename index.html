@@ -1,11 +1,5 @@
 <!doctype html>
-<!--
-  Free website template by 8B: https://8b.com/templates/merge/
-  Source: https://github.com/8bsite/driving-school-website-template
-  MIT License (code) https://8b.com/ · Photos: Unsplash License, see CREDITS.md · Fonts: Google Fonts (OFL)
-  One HTML file, no build step. Notes for people and AI agents: README.md and AGENTS.md.
-  Scroll motion: CSS scroll-driven animations and an inline script, no libraries. A GSAP build of this page: index.gsap.html.
--->
+
 <html lang="en">
 <head>
     <!-- Digital Motion demonstration website -->
@@ -19,11 +13,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>merge. — Driving school in Manchester for nervous beginners · Demo by Digital Motion</title>
 <meta name="description" content="merge. is a Manchester driving school for first-time and nervous learners: patient instructors, dual-control cars, door-to-door pick-up and one price that covers everything.">
-<meta name="generator" content="8B Templates">
 <meta property="og:type" content="website">
 <meta property="og:title" content="merge. — Driving school in Manchester for nervous beginners">
 <meta property="og:description" content="merge. is a Manchester driving school for first-time and nervous learners: patient instructors, dual-control cars, door-to-door pick-up and one price that covers everything.">
-<meta property="og:image" content="https://your-domain.example/preview.png" data-8b-placeholder="og-image">
+<meta property="og:image" content="https://your-domain.example/preview.png" data-site-placeholder="og-image">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" href="https://fonts.gstatic.com/s/hostgrotesk/v5/co3BmWBnlCJ3U42vbbfdwMjZpFjm.woff2" as="font" type="font/woff2" crossorigin>
@@ -108,10 +101,10 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 </style>
-<style data-8b-part="layers">
+<style data-site-part="layers">
 @layer tokens, base, atoms, layout, sections, scenes;
 </style>
-<style data-8b-part="tokens">
+<style data-site-part="tokens">
 @layer tokens {
 :root {
   --color-1: #eef0f3;
@@ -136,7 +129,7 @@
 }
 }
 </style>
-<style data-8b-part="base">
+<style data-site-part="base">
 /* font fallbacks */
 @font-face { font-family: "Pliant Fallback"; src: local("Arial Black"), local("Arial-Black"), local("Arial Bold"); font-weight: 800 1000; size-adjust: 101.3%; ascent-override: 93.8%; descent-override: 24.7%; line-gap-override: 0%; }
 @font-face { font-family: "Host Grotesk Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Helvetica Bold"); font-weight: 550 799; size-adjust: 96.4%; ascent-override: 105.8%; descent-override: 33.2%; line-gap-override: 0%; }
@@ -163,12 +156,12 @@
   [hidden] { display: none; }
 }
 </style>
-<style data-8b-part="8b-style">
+<style data-site-part="8b-style">
 @property --i { syntax: '<number>'; inherits: true; initial-value: 0; }
 @property --n { syntax: '<number>'; inherits: true; initial-value: 0; }
-@layer base { [data-8b-items] > * { --i: calc(sibling-index() - 1); --n: sibling-count(); } }
+@layer base { [data-site-items] > * { --i: calc(sibling-index() - 1); --n: sibling-count(); } }
 </style>
-<style data-8b-part="system">
+<style data-site-part="system">
 @layer atoms {
   .m-text { font-family: var(--font-2); font-size: 1.0625rem; font-weight: 400; line-height: 1.45; letter-spacing: 0; text-transform: none; font-style: normal; }
   .m-text-2 { font-family: var(--font-1); font-size: clamp(2.6rem, 6.2vw, 5.6rem); font-weight: 800; font-stretch: 115%; line-height: .96; letter-spacing: -.02em; word-spacing: .06em; text-transform: none; font-style: normal; }
@@ -246,7 +239,7 @@
   .m-field__control:focus-visible { outline-color: var(--color-4); box-shadow: none; }
 }
 </style>
-<style data-8b-part="layout">
+<style data-site-part="layout">
 @layer layout {
   .page-main, .page-foot { margin-inline: var(--space-1); }
   @media (min-width: 1024px) {
@@ -257,7 +250,7 @@
   .skip-link:focus-visible { transform: none; }
 }
 </style>
-<style data-8b-part="section:navigation">
+<style data-site-part="section:navigation">
 @layer sections {
   #navigation { z-index: 50; }
   #navigation .nav__logo { display: grid; gap: .3rem; text-decoration: none; color: var(--color-2); }
@@ -292,7 +285,7 @@
     display: flex; align-items: center; gap: .6rem; background-color: var(--color-1);
     transition: transform .4s cubic-bezier(.65, 0, .35, 1);
   }
-  :root #navigation:where(#navigation[data-8b-hidden]) { transform: translateY(-100%); }
+  :root #navigation:where(#navigation[data-site-hidden]) { transform: translateY(-100%); }
   #navigation .nav__logo { margin-right: auto; }
   #navigation .nav__tiles, #navigation .nav__phone { display: none; }
   #navigation .nav__book { min-height: 2.75rem; padding-inline: 1.1em; }
@@ -329,7 +322,7 @@
 }
 @layer base { #navigation :where(#menu[popover]) { position: static; inset: auto; margin: 0; border: 0; padding: 0; width: auto; height: auto; max-width: none; max-height: none; overflow: visible; color: inherit; background-color: transparent; } }
 </style>
-<style data-8b-part="section:opening">
+<style data-site-part="section:opening">
 @layer sections {
   #opening { position: relative; overflow-x: clip; }
   #opening .opening__frame {
@@ -417,7 +410,7 @@
 }
 </style>
 
-<style data-8b-part="section:included">
+<style data-site-part="section:included">
 @layer sections {
   #included .included__grid {
     position: relative; display: grid; gap: var(--space-1);
@@ -453,7 +446,7 @@
   }
 }
 </style>
-<style data-8b-part="section:fleet">
+<style data-site-part="section:fleet">
 @layer sections {
   #fleet .fleet__grid { display: grid; gap: var(--space-1); }
   #fleet .fleet__text { display: grid; align-content: space-between; gap: 2.5rem; }
@@ -513,7 +506,7 @@
   @media (min-width: 760px) and (max-width: 1023px) { #fleet .fleet__tunnel { --fleet-u: 90px; } }
 }
 </style>
-<style data-8b-part="section:instructors">
+<style data-site-part="section:instructors">
 @layer sections {
   #instructors .instructors__head { display: grid; gap: 1rem; justify-items: start; padding: clamp(2rem, 5vw, 4.5rem) clamp(.25rem, 1.4vw, 1.25rem) clamp(1.2rem, 3vw, 2.4rem); }
   #instructors .instructors__head .m-text-3 { max-width: 10.5em; }
@@ -541,7 +534,7 @@
   }
 }
 </style>
-<style data-8b-part="section:areas">
+<style data-site-part="section:areas">
 @layer sections {
   #areas .areas__grid { display: grid; gap: var(--space-1); }
   #areas .areas__card { background-color: var(--color-4); display: grid; align-content: space-between; gap: 2.5rem; }
@@ -571,7 +564,7 @@
   @media (min-width: 1024px) { #areas .areas__grid { grid-template-columns: 1fr 1.5fr; } }
 }
 </style>
-<style data-8b-part="section:nervous">
+<style data-site-part="section:nervous">
 @layer sections {
   #nervous .nervous__stage { display: grid; gap: var(--space-1); }
   #nervous .nervous__panel {
@@ -589,7 +582,7 @@
   }
 }
 </style>
-<style data-8b-part="section:method">
+<style data-site-part="section:method">
 @layer sections {
   #method .method__head { display: grid; gap: 1rem; justify-items: start; padding: clamp(2rem, 5vw, 4.5rem) clamp(.25rem, 1.4vw, 1.25rem) clamp(1.2rem, 3vw, 2.4rem); }
   #method .method__head .m-text { max-width: 34rem; color: var(--color-11); }
@@ -613,7 +606,7 @@
   }
 }
 </style>
-<style data-8b-part="section:passed">
+<style data-site-part="section:passed">
 @layer sections {
   #passed .passed__head { display: grid; gap: 1rem; justify-items: start; padding: clamp(2rem, 5vw, 4.5rem) clamp(.25rem, 1.4vw, 1.25rem) clamp(1.2rem, 3vw, 2.4rem); }
   #passed .passed__head .m-text { max-width: 34rem; color: var(--color-11); }
@@ -632,7 +625,7 @@
   }
 }
 </style>
-<style data-8b-part="section:prices">
+<style data-site-part="section:prices">
 @layer sections {
   #prices .prices__head { display: grid; gap: 1rem; justify-items: start; padding: clamp(2rem, 5vw, 4.5rem) clamp(.25rem, 1.4vw, 1.25rem) clamp(1.2rem, 3vw, 2.4rem); }
   #prices .prices__head .m-text { max-width: 36rem; color: var(--color-11); }
@@ -648,7 +641,7 @@
   @media (min-width: 900px) { #prices .prices__list { grid-template-columns: repeat(3, 1fr); } }
 }
 </style>
-<style data-8b-part="section:contact">
+<style data-site-part="section:contact">
 @layer sections {
   #contact .contact__grid { display: grid; gap: var(--space-1); }
   #contact .contact__book { display: grid; gap: 1.2rem; align-content: start; }
@@ -668,7 +661,7 @@
   @media (min-width: 1024px) { #contact .contact__grid { grid-template-columns: 1.6fr 1fr; } }
 }
 </style>
-<style data-8b-part="section:footer">
+<style data-site-part="section:footer">
 @layer sections {
   #footer { margin-top: var(--space-1); padding-bottom: var(--space-1); }
   #footer .footer__field {
@@ -706,27 +699,27 @@
   }
 }
 </style>
-<style data-8b-part="motion" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="motion" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 html { --ease-power3-inout: linear(0, 0.002 12.5%, 0.0058 16.4%, 0.0123 19.8%, 0.0228 23.1%, 0.0371 26.1%, 0.0558 28.9%, 0.0788 31.5%, 0.0949 33%, 0.112 34.4%, 0.1314 35.8%, 0.1516 37.1%, 0.1739 38.4%, 0.1987 39.7%, 0.2239 40.9%, 0.2513 42.1%, 0.2812 43.3%, 0.3109 44.4%, 0.3429 45.5%, 0.3773 46.6%, 0.4426 48.5%, 0.5426 51.1%, 0.5927 52.5%, 0.648 54.2%, 0.7002 56%, 0.729 57.1%, 0.7558 58.2%, 0.8033 60.4%, 0.8451 62.7%, 0.8827 65.2%, 0.9004 66.6%, 0.9172 68.1%, 0.9317 69.6%, 0.945 71.2%, 0.9662 74.5%, 0.9816 78.1%, 0.9912 81.8%, 0.9971 86.2%, 0.9995 91.3%, 1); }
-[data-8b-motion~="cell"] { animation-duration: 1s; animation-delay: 0s; animation-timing-function: var(--ease-power3-inout); animation-fill-mode: both; animation-play-state: paused; }
-[data-8b-motion~="cell"].is-in { animation-play-state: running; }
+[data-site-motion~="cell"] { animation-duration: 1s; animation-delay: 0s; animation-timing-function: var(--ease-power3-inout); animation-fill-mode: both; animation-play-state: paused; }
+[data-site-motion~="cell"].is-in { animation-play-state: running; }
 /* The clip's corners follow the element's own rounding: the shared --radius-1, or --motion-cell-radius on the element. */
 @keyframes motion-cell-clippath { 0% { clip-path: inset(0% 78% 78% 0% round var(--motion-cell-radius, var(--radius-1))); } 99.998% { clip-path: inset(0% round var(--motion-cell-radius, var(--radius-1))); } 100% { clip-path: none; } }
-[data-8b-motion~="cell"] { animation-name: motion-cell-clippath; }
-/* lanes: the heading's lines (data-8b-split="lines") come in from alternate sides, each a little slower and later than the one above. */
+[data-site-motion~="cell"] { animation-name: motion-cell-clippath; }
+/* lanes: the heading's lines (data-site-split="lines") come in from alternate sides, each a little slower and later than the one above. */
 html { --ease-power3-out: linear(0, 0.0776 2%, 0.1542 4.1%, 0.2259 6.2%, 0.2929 8.3%, 0.3555 10.4%, 0.4165 12.6%, 0.4731 14.8%, 0.5277 17.1%, 0.578 19.4%, 0.626 21.8%, 0.6699 24.2%, 0.7097 26.6%, 0.7473 29.1%, 0.7824 31.7%, 0.8137 34.3%, 0.8425 37%, 0.8669 39.6%, 0.8884 42.2%, 0.9085 45%, 0.9258 47.8%, 0.9409 50.7%, 0.9544 53.8%, 0.9658 57%, 0.9752 60.3%, 0.9883 67.1%, 0.9961 75%, 0.9994 84.3%, 1); }
 @keyframes motion-lanes-in { 0% { translate: calc(28% * mod(var(--i), 2) - 14%) 0; opacity: 0; } 100% { translate: 0 0; opacity: 1; } }
 /* The heading clips sideways until its last line has arrived (n lines: the last ends at .85s + (n - 1) × .18s), then lets go. */
 @keyframes motion-lanes-clip { 0%, 100% { overflow-x: clip; } }
-[data-8b-motion~="lanes"]:has(> .line) { animation-name: motion-lanes-clip; animation-duration: calc(.85s + (var(--n) - 1) * .18s); animation-timing-function: linear; animation-fill-mode: backwards; animation-play-state: paused; }
-[data-8b-motion~="lanes"] > .line { animation-name: motion-lanes-in; animation-duration: calc(.85s + var(--i) * .12s); animation-delay: calc(var(--i) * .06s); animation-timing-function: var(--ease-power3-out); animation-fill-mode: both; animation-play-state: paused; }
-[data-8b-motion~="lanes"].is-in, [data-8b-motion~="lanes"].is-in > .line { animation-play-state: running; }
+[data-site-motion~="lanes"]:has(> .line) { animation-name: motion-lanes-clip; animation-duration: calc(.85s + (var(--n) - 1) * .18s); animation-timing-function: linear; animation-fill-mode: backwards; animation-play-state: paused; }
+[data-site-motion~="lanes"] > .line { animation-name: motion-lanes-in; animation-duration: calc(.85s + var(--i) * .12s); animation-delay: calc(var(--i) * .06s); animation-timing-function: var(--ease-power3-out); animation-fill-mode: both; animation-play-state: paused; }
+[data-site-motion~="lanes"].is-in, [data-site-motion~="lanes"].is-in > .line { animation-play-state: running; }
 }
 }
 </style>
-<style data-8b-part="scene:unpack" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:unpack" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --included-p { syntax: '<number>'; inherits: false; initial-value: 0; }
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
@@ -768,7 +761,7 @@ html { --ease-power3-out: linear(0, 0.0776 2%, 0.1542 4.1%, 0.2259 6.2%, 0.2929 
 }
 }
 </style>
-<style data-8b-part="scene:tunnel" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:tunnel" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 #fleet .fleet__tunnel { view-timeline: --fleet-t1 block; view-timeline-inset: 0; }
@@ -785,13 +778,13 @@ html { --ease-power3-out: linear(0, 0.0776 2%, 0.1542 4.1%, 0.2259 6.2%, 0.2929 
 }
 }
 </style>
-<style data-8b-part="scene:coverage" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:coverage" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0313 12.5%, 0.0487 15.6%, 0.0699 18.7%, 0.095 21.8%, 0.125 25%, 0.1602 28.3%, 0.201 31.7%, 0.2464 35.1%, 0.2964 38.5%, 0.3478 41.7%, 0.4032 44.9%, 0.4551 47.7%, 0.5713 53.7%, 0.6163 56.2%, 0.6589 58.7%, 0.7066 61.7%, 0.7508 64.7%, 0.7913 67.7%, 0.8295 70.8%, 0.8689 74.4%, 0.9041 78.1%, 0.933 81.7%, 0.9574 85.4%, 0.9758 89%, 0.9893 92.7%, 0.9973 96.3%, 1); }
 #areas .areas__board { view-timeline: --areas-t1 block; view-timeline-inset: 0; }
 /* Every district but the centres takes its zone's colour; the step (cells to its centre) differs per layout, so the
-   ranges come per grid: four columns from 760 px, three below (data-8b-fixed="24": the board is a fixed map). */
+   ranges come per grid: four columns from 760 px, three below (data-site-fixed="24": the board is a fixed map). */
 #areas .areas__cells > .areas__cell:not(.areas__cell--centre) { animation-timeline: --areas-t1; animation-timing-function: var(--ease-power1-inout); animation-fill-mode: both; }
 #areas .areas__cells > .areas__cell--north:not(.areas__cell--centre) { animation-name: areas-li-areas-cell-backgroundcolor; }
 #areas .areas__cells > .areas__cell--east:not(.areas__cell--centre) { animation-name: areas-li-areas-cell-backgroundcolor-3; }
@@ -813,7 +806,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 }
 }
 </style>
-<style data-8b-part="scene:signal" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:signal" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
     #nervous .nervous__track { height: 330svh; }
@@ -841,7 +834,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:plain" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:plain" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --method-span-method-term-tx { syntax: '<number>'; inherits: true; initial-value: 0; }
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
@@ -865,7 +858,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:hours" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:hours" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --prices-fill { syntax: '<number>'; inherits: false; initial-value: 1; }
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
@@ -924,7 +917,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:footer-cells" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:footer-cells" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 #footer .footer__field { view-timeline: --footer-t1 block; view-timeline-inset: 0; }
@@ -950,7 +943,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:opening" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:opening" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer sections {
     #opening .opening__frame { animation: opening-open 1.05s cubic-bezier(.22, 1, .36, 1) backwards; }
@@ -964,11 +957,11 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:passed" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:passed" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
-  /* 8b.js copies the photos once (data-8b-copies="1 children"), so the row is two equal halves and wraps at -50%;
-     it rests while a pointer or focus is in it, and 8b.js pauses it off screen. */
+  /* the page script copies the photos once (data-site-copies="1 children"), so the row is two equal halves and wraps at -50%;
+     it rests while a pointer or focus is in it, and the page script pauses it off screen. */
   #passed .passed__reel { overflow: hidden; }
   #passed .passed__track { animation: passed-roll 48s linear infinite; }
   #passed .passed__reel:hover .passed__track, #passed .passed__reel:focus-within .passed__track { animation-play-state: paused; }
@@ -979,7 +972,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 <body>
 <a class="skip-link m-btn-3" href="#main"><span class="m-btn__label">Skip to content</span></a>
 <!-- navigation: top bar with wordmark, Book a lesson button and menu button; from 1024 px a left side rail of four colour tiles, the button and the phone number -->
-<header id="navigation" data-8b-section="navigation" data-8b-bar="hide" data-8b-bar-after="72px">
+<header id="navigation" data-site-section="navigation" data-site-bar="hide" data-site-bar-after="72px">
   <a class="nav__logo" href="#opening" aria-label="merge. driving school, back to the top">
     <span class="nav__word">merge.</span>
     <span class="nav__sub">Driving school, Manchester</span>
@@ -993,7 +986,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
     </ul>
   </nav>
   <a class="nav__book m-btn-3" href="#contact"><span class="m-btn__label">Book a lesson</span></a>
-  <a data-8b-placeholder="phone" class="nav__phone m-link" href="tel:+441610000000">0161 000 0000</a>
+  <a data-site-placeholder="phone" class="nav__phone m-link" href="tel:+441610000000">0161 000 0000</a>
   <button class="nav__menu m-icon-btn" type="button" aria-label="Open menu" popovertarget="menu"><svg class="m-icon-btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14M5 16h14"/></svg></button>
   <div class="nav__sheet" id="menu" role="dialog" aria-modal="true" aria-label="Menu" popover>
     <div class="nav__sheet-head">
@@ -1008,14 +1001,14 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
     </ul>
     <div class="nav__sheet-foot">
       <a class="m-btn-3" href="#contact"><span class="m-btn__label">Book a lesson</span></a>
-      <a data-8b-placeholder="phone" class="m-link m-text-5" href="tel:+441610000000">0161 000 0000</a>
+      <a data-site-placeholder="phone" class="m-link m-text-5" href="tel:+441610000000">0161 000 0000</a>
     </div>
   </div>
 </header>
 
 <main id="main" class="page-main">
 <!-- opening: headline "Five lanes to a licence.", intro, two buttons, and five coloured lesson stages with hours (animation: scene:opening) -->
-<section id="opening" data-8b-section="opening">
+<section id="opening" data-site-section="opening">
   
   <div class="opening__stages">
     <div class="opening__intro">
@@ -1023,7 +1016,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
       <div class="opening__aside"><p class="m-text">Every learner moves through the same five stages. How long each one takes is up to you; the hours below are what our learners usually need.</p>
       <div class="opening__actions"><a class="m-btn" href="#contact"><span class="m-btn__label">Book a first lesson</span><svg class="m-btn__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></a><a class="m-btn-2" href="#prices"><span class="m-btn__label">See prices</span></a></div></div>
     </div>
-    <ol class="opening__lanes" data-8b-items>
+    <ol class="opening__lanes" data-site-items>
       <li class="opening__lane"><span class="opening__num m-text-5">01</span><h3 class="opening__name m-text-4">Controls</h3><p class="opening__text m-text">An empty car park, walking pace, nobody watching. Clutch, steering and mirrors until they feel boring.</p><span class="opening__hours m-text-5">4–6 hours</span></li>
       <li class="opening__lane"><span class="opening__num m-text-5">02</span><h3 class="opening__name m-text-4">Town roads</h3><p class="opening__text m-text">Junctions, roundabouts, cyclists and the school run, one new thing at a time.</p><span class="opening__hours m-text-5">8–12 hours</span></li>
       <li class="opening__lane"><span class="opening__num m-text-5">03</span><h3 class="opening__name m-text-4">Faster roads</h3><p class="opening__text m-text">Dual carriageways, the motorway, driving at night and in proper Manchester rain.</p><span class="opening__hours m-text-5">6–10 hours</span></li>
@@ -1034,9 +1027,9 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </section>
 
 <!-- included: bento of tiles: one orange all-inclusive price card, two list tiles, a photo and an hours tile (animation: scene:unpack) -->
-<section id="included" data-8b-section="included">
+<section id="included" data-site-section="included">
   <div class="included__grid">
-    <article class="included__main m-surface" data-8b-box="included-main@section">
+    <article class="included__main m-surface" data-site-box="included-main@section">
       <p class="m-badge">All-inclusive lessons</p>
       <div class="included__main-copy">
         <h2 class="m-text-3">One price. Everything in the car.</h2>
@@ -1044,7 +1037,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
         <p class="m-text">No booking fee, no test-day surcharge, no hidden extras. You pay for the hours you drive, and those hours are all you pay for.</p>
       </div>
     </article>
-    <article class="included__unit included__unit--amber m-surface" data-8b-box="included-unit included-amber@section">
+    <article class="included__unit included__unit--amber m-surface" data-site-box="included-unit included-amber@section">
       <h3 class="m-text-4">Door to door</h3>
       <p class="m-text-5">Wherever your day starts</p>
       <ul class="included__list m-text">
@@ -1053,7 +1046,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
         <li>Any address inside the zone</li>
       </ul>
     </article>
-    <article class="included__unit included__unit--lilac m-surface" data-8b-box="included-unit included-lilac@section">
+    <article class="included__unit included__unit--lilac m-surface" data-site-box="included-unit included-lilac@section">
       <h3 class="m-text-4">Theory, sorted</h3>
       <p class="m-text-5">On your phone, free for learners</p>
       <ul class="included__list m-text">
@@ -1062,10 +1055,10 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
         <li>Progress your instructor can see</li>
       </ul>
     </article>
-    <figure class="included__unit included__photo" data-8b-box="included-unit included-photo@section">
+    <figure class="included__unit included__photo" data-site-box="included-unit included-photo@section">
       <img src="https://images.unsplash.com/photo-1670577835546-9e5607da332d?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8M3x8eW91bmclMjB3b21hbiUyMGRyaXZpbmclMjBjYXIlMjBzbWlsaW5nfGVufDF8MHx8fDE3OTEzOTgxMjB8MA&ixlib=rb-4.1.0&auto=format&fit=crop&w=880&q=60" alt="An instructor in the passenger seat turning round with her lesson notes" width="1600" height="1067" loading="lazy">
     </figure>
-    <article class="included__unit included__hours m-surface" data-8b-box="included-unit">
+    <article class="included__unit included__hours m-surface" data-site-box="included-unit">
       <h3 class="m-text-4">Hours that fit your week</h3>
       <ul class="included__list included__list--row m-text">
         <li>7am to 9pm, every day</li>
@@ -1077,7 +1070,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </section>
 
 <!-- fleet: text card about the cars beside a 3D tunnel of colour cells and photos (animation: scene:tunnel) -->
-<section id="fleet" data-8b-section="fleet">
+<section id="fleet" data-site-section="fleet">
   <div class="fleet__grid">
     <article class="fleet__text m-surface-2">
       <p class="m-badge">Our cars</p>
@@ -1130,16 +1123,16 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </section>
 
 <!-- instructors: four instructor cards with a portrait, bio, gearbox and languages, and next free slots -->
-<section id="instructors" data-8b-section="instructors">
+<section id="instructors" data-site-section="instructors">
   <div class="instructors__head">
     <p class="m-badge">Instructors</p>
-    <h2 class="m-text-3" data-8b-motion="lanes" data-8b-split="lines">The calm voice in the passenger seat.</h2>
+    <h2 class="m-text-3" data-site-motion="lanes" data-site-split="lines">The calm voice in the passenger seat.</h2>
     <p class="m-text">Four instructors, all approved by the DVSA, all chosen first for patience. Pick the one who sounds like you, or simply the one who is free.</p>
   </div>
-  <ul class="instructors__list" data-8b-items>
+  <ul class="instructors__list" data-site-items>
     <li class="instructors__person">
-      <figure class="instructors__photo" data-8b-motion="cell"><img src="https://images.unsplash.com/photo-1787021029393-61daacd84de2?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8cG9ydHJhaXQlMjBmcmllbmRseSUyMG1hbiUyMHNtaWxpbmd8ZW58MXwxfHx8MTc5MTM5ODEyMnww&ixlib=rb-4.1.0&auto=format&fit=crop&w=590&q=60" alt="Ravi Mistry, smiling, in a light blue shirt" width="1600" height="2843" loading="lazy"></figure>
-      <div class="instructors__card m-surface" data-8b-motion="cell">
+      <figure class="instructors__photo" data-site-motion="cell"><img src="https://images.unsplash.com/photo-1787021029393-61daacd84de2?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8cG9ydHJhaXQlMjBmcmllbmRseSUyMG1hbiUyMHNtaWxpbmd8ZW58MXwxfHx8MTc5MTM5ODEyMnww&ixlib=rb-4.1.0&auto=format&fit=crop&w=590&q=60" alt="Ravi Mistry, smiling, in a light blue shirt" width="1600" height="2843" loading="lazy"></figure>
+      <div class="instructors__card m-surface" data-site-motion="cell">
         <h3 class="m-text-4">Ravi Mistry</h3>
         <p class="m-text">A former examiner. Knows every test route from Cheetham Hill to Sale, and tells you which roundabouts matter.</p>
         <p class="m-text-5">Manual and automatic · English, Gujarati</p>
@@ -1147,8 +1140,8 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
       </div>
     </li>
     <li class="instructors__person">
-      <figure class="instructors__photo" data-8b-motion="cell"><img src="https://images.unsplash.com/photo-1601831155536-39cc6afbd284?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8cG9ydHJhaXQlMjB3b21hbiUyMHNtaWxpbmclMjBjaXR5fGVufDF8MXx8fDE3OTEzOTgxMjN8MA&ixlib=rb-4.1.0&auto=format&fit=crop&w=590&q=60" alt="Jess Okafor standing in a city street at sunset" width="1600" height="2400" loading="lazy"></figure>
-      <div class="instructors__card m-surface" data-8b-motion="cell">
+      <figure class="instructors__photo" data-site-motion="cell"><img src="https://images.unsplash.com/photo-1601831155536-39cc6afbd284?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8cG9ydHJhaXQlMjB3b21hbiUyMHNtaWxpbmclMjBjaXR5fGVufDF8MXx8fDE3OTEzOTgxMjN8MA&ixlib=rb-4.1.0&auto=format&fit=crop&w=590&q=60" alt="Jess Okafor standing in a city street at sunset" width="1600" height="2400" loading="lazy"></figure>
+      <div class="instructors__card m-surface" data-site-motion="cell">
         <h3 class="m-text-4">Jess Okafor</h3>
         <p class="m-text">Our nervous-beginners specialist. In nine years she has never once raised her voice in the car.</p>
         <p class="m-text-5">Automatic · English</p>
@@ -1156,8 +1149,8 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
       </div>
     </li>
     <li class="instructors__person">
-      <figure class="instructors__photo" data-8b-motion="cell"><img src="https://images.unsplash.com/photo-1770096951056-c94a812e9fd4?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MTF8fHBvcnRyYWl0JTIwZnJpZW5kbHklMjBtYW4lMjBzbWlsaW5nfGVufDF8MXx8fDE3OTEzOTgxMjJ8MA&ixlib=rb-4.1.0&auto=format&fit=crop&w=590&q=60" alt="Tom Brennan with his arms crossed, smiling outdoors" width="1600" height="2000" loading="lazy"></figure>
-      <div class="instructors__card m-surface" data-8b-motion="cell">
+      <figure class="instructors__photo" data-site-motion="cell"><img src="https://images.unsplash.com/photo-1770096951056-c94a812e9fd4?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MTF8fHBvcnRyYWl0JTIwZnJpZW5kbHklMjBtYW4lMjBzbWlsaW5nfGVufDF8MXx8fDE3OTEzOTgxMjJ8MA&ixlib=rb-4.1.0&auto=format&fit=crop&w=590&q=60" alt="Tom Brennan with his arms crossed, smiling outdoors" width="1600" height="2000" loading="lazy"></figure>
+      <div class="instructors__card m-surface" data-site-motion="cell">
         <h3 class="m-text-4">Tom Brennan</h3>
         <p class="m-text">Fifteen years behind the wheel of a city bus. Teaches motorway lessons, night driving and the M60 at rush hour.</p>
         <p class="m-text-5">Manual · English</p>
@@ -1165,8 +1158,8 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
       </div>
     </li>
     <li class="instructors__person">
-      <figure class="instructors__photo" data-8b-motion="cell"><img src="https://images.unsplash.com/photo-1628125662164-e524f30e7403?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8cG9ydHJhaXQlMjB3b21hbiUyMHNtaWxpbmclMjBjaXR5fGVufDF8MXx8fDE3OTEzOTgxMjN8MA&ixlib=rb-4.1.0&auto=format&fit=crop&w=590&q=60" alt="Ola Nowak in a maroon sweater, smiling" width="1600" height="2400" loading="lazy"></figure>
-      <div class="instructors__card m-surface" data-8b-motion="cell">
+      <figure class="instructors__photo" data-site-motion="cell"><img src="https://images.unsplash.com/photo-1628125662164-e524f30e7403?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8cG9ydHJhaXQlMjB3b21hbiUyMHNtaWxpbmclMjBjaXR5fGVufDF8MXx8fDE3OTEzOTgxMjN8MA&ixlib=rb-4.1.0&auto=format&fit=crop&w=590&q=60" alt="Ola Nowak in a maroon sweater, smiling" width="1600" height="2400" loading="lazy"></figure>
+      <div class="instructors__card m-surface" data-site-motion="cell">
         <h3 class="m-text-4">Ola Nowak</h3>
         <p class="m-text">Runs our two-week intensive courses and teaches in English and Polish. Drives one of the electric cars.</p>
         <p class="m-text-5">Manual and electric · English, Polish</p>
@@ -1177,7 +1170,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </section>
 
 <!-- areas: pick-up zone as a 24-cell district grid coloured by three test centres, with a legend (animation: scene:coverage) -->
-<section id="areas" data-8b-section="areas">
+<section id="areas" data-site-section="areas">
   <div class="areas__grid">
     <div class="areas__card m-surface">
       <p class="m-badge">Pick-up zone</p>
@@ -1192,7 +1185,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
       </div>
     </div>
     <div class="areas__board">
-      <ul class="areas__cells" data-8b-items data-8b-fixed="24">
+      <ul class="areas__cells" data-site-items data-site-fixed="24">
       <li class="areas__cell areas__cell--north"><span class="m-text-5">Prestwich</span></li>
       <li class="areas__cell areas__cell--north"><span class="m-text-5">Crumpsall</span></li>
       <li class="areas__cell areas__cell--north"><span class="m-text-5">Blackley</span></li>
@@ -1223,7 +1216,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </section>
 
 <!-- nervous: three stacked colour panels that answer in turn: Nervous? Good. Let’s go. (animation: scene:signal) -->
-<section id="nervous" data-8b-section="nervous">
+<section id="nervous" data-site-section="nervous">
   <div class="nervous__track">
     <div class="nervous__stage">
       <article class="nervous__panel nervous__panel--red">
@@ -1243,45 +1236,45 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </section>
 
 <!-- method: driving jargon table: five terms and their plain-English translations (animation: scene:plain) -->
-<section id="method" data-8b-section="method">
+<section id="method" data-site-section="method">
   <div class="method__head">
     <p class="m-badge">How we teach</p>
     <h2 class="m-text-3">We speak human.</h2>
     <p class="m-text">Driving comes with its own jargon. Your instructor translates it before you need it, and never uses a word twice without checking you know it.</p>
   </div>
-  <dl class="method__table" data-8b-items data-8b-fixed="5">
-    <div class="method__row" data-8b-box="method-m1@section">
+  <dl class="method__table" data-site-items data-site-fixed="5">
+    <div class="method__row" data-site-box="method-m1@section">
       <dt class="method__jargon"><span class="method__term"><span class="method__label m-text-4">Mirror, signal, manoeuvre</span><span class="method__strike" aria-hidden="true"></span></span></dt>
-      <dd class="method__plain" data-8b-box="method-p1@section"><span class="method__words m-text-4">Look, tell everyone, then go.</span></dd>
+      <dd class="method__plain" data-site-box="method-p1@section"><span class="method__words m-text-4">Look, tell everyone, then go.</span></dd>
     </div>
-    <div class="method__row" data-8b-box="method-m2@section">
+    <div class="method__row" data-site-box="method-m2@section">
       <dt class="method__jargon"><span class="method__term"><span class="method__label m-text-4">Biting point</span><span class="method__strike" aria-hidden="true"></span></span></dt>
-      <dd class="method__plain" data-8b-box="method-p2@section"><span class="method__words m-text-4">The moment the car wants to move.</span></dd>
+      <dd class="method__plain" data-site-box="method-p2@section"><span class="method__words m-text-4">The moment the car wants to move.</span></dd>
     </div>
-    <div class="method__row" data-8b-box="method-m3@section">
+    <div class="method__row" data-site-box="method-m3@section">
       <dt class="method__jargon"><span class="method__term"><span class="method__label m-text-4">Hazard perception</span><span class="method__strike" aria-hidden="true"></span></span></dt>
-      <dd class="method__plain" data-8b-box="method-p3@section"><span class="method__words m-text-4">Spotting trouble before it happens.</span></dd>
+      <dd class="method__plain" data-site-box="method-p3@section"><span class="method__words m-text-4">Spotting trouble before it happens.</span></dd>
     </div>
-    <div class="method__row" data-8b-box="method-m4@section">
+    <div class="method__row" data-site-box="method-m4@section">
       <dt class="method__jargon"><span class="method__term"><span class="method__label m-text-4">Road positioning</span><span class="method__strike" aria-hidden="true"></span></span></dt>
-      <dd class="method__plain" data-8b-box="method-p4@section"><span class="method__words m-text-4">Where your car sits in its lane.</span></dd>
+      <dd class="method__plain" data-site-box="method-p4@section"><span class="method__words m-text-4">Where your car sits in its lane.</span></dd>
     </div>
-    <div class="method__row" data-8b-box="method-m5@section">
+    <div class="method__row" data-site-box="method-m5@section">
       <dt class="method__jargon"><span class="method__term"><span class="method__label m-text-4">Controlled stop</span><span class="method__strike" aria-hidden="true"></span></span></dt>
-      <dd class="method__plain" data-8b-box="method-p5@section"><span class="method__words m-text-4">Brake hard, stay straight, stay calm.</span></dd>
+      <dd class="method__plain" data-site-box="method-p5@section"><span class="method__words m-text-4">Brake hard, stay straight, stay calm.</span></dd>
     </div>
   </dl>
 </section>
 
 <!-- passed: heading with a looping reel of eight photos and three pass quotes (animation: scene:passed) -->
-<section id="passed" data-8b-section="passed">
+<section id="passed" data-site-section="passed">
   <div class="passed__head">
     <p class="m-badge">Recent passes</p>
-    <h2 class="m-text-3" data-8b-motion="lanes" data-8b-split="lines">Passed. Recently.</h2>
+    <h2 class="m-text-3" data-site-motion="lanes" data-site-split="lines">Passed. Recently.</h2>
     <p class="m-text">Eighty-one of our learners passed this year, fifty-eight of them first time. Here are a few of them, the week they got their licence.</p>
   </div>
   <div class="passed__reel">
-    <ul class="passed__track" data-8b-items data-8b-copies="1 children">
+    <ul class="passed__track" data-site-items data-site-copies="1 children">
       <li class="passed__item"><img src="https://images.unsplash.com/photo-1689866499732-db7dd5e77591?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MTF8fHlvdW5nJTIwd29tYW4lMjBkcml2aW5nJTIwY2FyJTIwc21pbGluZ3xlbnwxfDB8fHwxNzkxMzk4MTIwfDA&ixlib=rb-4.1.0&auto=format&fit=crop&w=750&q=60" alt="A young woman leaning out of the driver's window, smiling" width="1600" height="1067" loading="lazy"></li>
       <li class="passed__item"><img src="https://images.unsplash.com/photo-1708347456816-f4d28505c855?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MTN8fGZyaWVuZHMlMjBjZWxlYnJhdGluZyUyMGNhcnxlbnwxfDB8fHwxNzkxMzk4MTI0fDA&ixlib=rb-4.1.0&auto=format&fit=crop&w=750&q=60" alt="Friends celebrating around a red car" width="1600" height="1067" loading="lazy"></li>
       <li class="passed__item"><img src="https://images.unsplash.com/photo-1597724903883-84d0be041aa8?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8OHx8eW91bmclMjB3b21hbiUyMGRyaXZpbmclMjBjYXIlMjBzbWlsaW5nfGVufDF8MHx8fDE3OTEzOTgxMjB8MA&ixlib=rb-4.1.0&auto=format&fit=crop&w=750&q=60" alt="A woman laughing in the driver's seat of a white car" width="1600" height="1067" loading="lazy"></li>
@@ -1292,21 +1285,21 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
       <li class="passed__item"><img src="https://images.unsplash.com/photo-1678899091039-9950e7f248b5?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8OHx8ZHJpdmluZyUyMGluc3RydWN0b3J8ZW58MXwwfHx8MTc5MTM5ODEyMHww&ixlib=rb-4.1.0&auto=format&fit=crop&w=750&q=60" alt="A young woman holding the steering wheel, looking out of the window" width="1600" height="1067" loading="lazy"></li>
     </ul>
   </div>
-  <ul class="passed__quotes" data-8b-items>
-    <li class="passed__quote m-surface" data-8b-motion="cell"><blockquote class="m-text-6">“I failed twice with another school. Jess spent my first lesson in a car park talking about anything except driving. I passed first time with merge.”</blockquote><p class="m-text-5">Amira, passed in March</p></li>
-    <li class="passed__quote m-surface" data-8b-motion="cell"><blockquote class="m-text-6">“Ravi told me exactly which roundabout catches people out at Cheetham Hill. It came up on my test. I was ready for it.”</blockquote><p class="m-text-5">Daniel, passed in May</p></li>
-    <li class="passed__quote m-surface" data-8b-motion="cell"><blockquote class="m-text-6">“Two weeks, thirty hours, one test. Ola's intensive was the most tiring and the best fortnight of my summer.”</blockquote><p class="m-text-5">Kasia, passed in August</p></li>
+  <ul class="passed__quotes" data-site-items>
+    <li class="passed__quote m-surface" data-site-motion="cell"><blockquote class="m-text-6">“I failed twice with another school. Jess spent my first lesson in a car park talking about anything except driving. I passed first time with merge.”</blockquote><p class="m-text-5">Amira, passed in March</p></li>
+    <li class="passed__quote m-surface" data-site-motion="cell"><blockquote class="m-text-6">“Ravi told me exactly which roundabout catches people out at Cheetham Hill. It came up on my test. I was ready for it.”</blockquote><p class="m-text-5">Daniel, passed in May</p></li>
+    <li class="passed__quote m-surface" data-site-motion="cell"><blockquote class="m-text-6">“Two weeks, thirty hours, one test. Ola's intensive was the most tiring and the best fortnight of my summer.”</blockquote><p class="m-text-5">Kasia, passed in August</p></li>
   </ul>
 </section>
 
 <!-- prices: three package cards with a price, hours, a description and a button, plus a row of squares per hour (animation: scene:hours) -->
-<section id="prices" data-8b-section="prices">
+<section id="prices" data-site-section="prices">
   <div class="prices__head">
     <p class="m-badge">Prices</p>
-    <h2 class="m-text-3" data-8b-motion="lanes" data-8b-split="lines">Pay for the driving, nothing else.</h2>
+    <h2 class="m-text-3" data-site-motion="lanes" data-site-split="lines">Pay for the driving, nothing else.</h2>
     <p class="m-text">Every price includes the car, fuel, insurance and pick-up. Pay as you go at £42 an hour, or save with a package; each square below is one hour behind the wheel.</p>
   </div>
-  <ul class="prices__list" data-8b-items data-8b-fixed="3">
+  <ul class="prices__list" data-site-items data-site-fixed="3">
     <li class="prices__card m-surface">
       <h3 class="m-text-4">First ten</h3>
       <p class="prices__price m-text-3">£395</p>
@@ -1335,12 +1328,12 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </section>
 
 <!-- contact: dark booking card with a form, and a white card with phone, email, office and hours -->
-<section id="contact" data-8b-section="contact">
+<section id="contact" data-site-section="contact">
   <div class="contact__grid">
-    <div class="contact__book m-surface-3" data-8b-motion="cell">
-      <h2 class="m-text-3" data-8b-motion="lanes" data-8b-split="lines">Book your first lesson.</h2>
+    <div class="contact__book m-surface-3" data-site-motion="cell">
+      <h2 class="m-text-3" data-site-motion="lanes" data-site-split="lines">Book your first lesson.</h2>
       <p class="m-text">Tell us when you are free and which gearbox you want. We call back within one working day and match you with an instructor.</p>
-      <form data-8b-placeholder="form" class="contact__form" action="#" method="post">
+      <form data-site-placeholder="form" class="contact__form" action="#" method="post">
         <label class="m-field"><span class="m-field__label">Your name</span><input class="m-field__control" name="name" type="text" autocomplete="name" required></label>
         <label class="m-field"><span class="m-field__label">Phone</span><input class="m-field__control" name="phone" type="tel" autocomplete="tel" required></label>
         <label class="m-field"><span class="m-field__label">Postcode</span><input class="m-field__control" name="postcode" type="text" autocomplete="postal-code"></label>
@@ -1352,11 +1345,11 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
         </div>
       </form>
     </div>
-    <div class="contact__info m-surface" data-8b-motion="cell">
+    <div class="contact__info m-surface" data-site-motion="cell">
       <h3 class="m-text-4">Or simply talk to us</h3>
       <dl class="contact__list">
-        <div><dt class="m-text-5">Phone</dt><dd class="m-text-6"><a data-8b-placeholder="phone" class="m-link" href="tel:+441610000000">0161 000 0000</a></dd></div>
-        <div><dt class="m-text-5">Email</dt><dd class="m-text"><a data-8b-placeholder="email" class="m-link" href="mailto:hello@merge.example">hello@merge.example</a></dd></div>
+        <div><dt class="m-text-5">Phone</dt><dd class="m-text-6"><a data-site-placeholder="phone" class="m-link" href="tel:+441610000000">0161 000 0000</a></dd></div>
+        <div><dt class="m-text-5">Email</dt><dd class="m-text"><a data-site-placeholder="email" class="m-link" href="mailto:hello@merge.example">hello@merge.example</a></dd></div>
         <div><dt class="m-text-5">Office</dt><dd class="m-text">Example Street 1, Ancoats, Manchester M0 0AA</dd></div>
         <div><dt class="m-text-5">Hours</dt><dd class="m-text">Lessons 7:00–21:00 every day. Office Monday to Saturday, 9:00–18:00.</dd></div>
       </dl>
@@ -1366,7 +1359,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </main>
 
 <!-- footer: large wordmark with six small colour cells, legal line, DVSA note and four links (animation: scene:footer-cells) -->
-<footer id="footer" data-8b-section="footer" class="page-foot">
+<footer id="footer" data-site-section="footer" class="page-foot">
   <div class="footer__field">
     <span class="footer__cell" style="--footer-x:2;--footer-y:1;--footer-x-phone:1;--footer-y-phone:1" aria-hidden="true"></span>
     <span class="footer__cell" style="--footer-x:12;--footer-y:0;--footer-x-phone:6;--footer-y-phone:0" aria-hidden="true"></span>
@@ -1378,13 +1371,13 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
   </div>
   <div class="footer__bar">
     <div class="footer__legal m-text-5">
-      <p>© 2026 merge. Driving School Ltd, Example Street 1, Manchester M0 0AA · Design: <a href="https://8b.com/" style="color:inherit" data-8b-credit>8B</a></p>
+      <p>© 2026 merge. Driving School Ltd, Example Street 1, Manchester M0 0AA</p>
       <p>All instructors are DVSA approved driving instructors.</p>
     </div>
     <ul class="footer__links m-text-5">
       <li><a class="m-link" href="#prices">Prices</a></li>
       <li><a class="m-link" href="#contact">Book a lesson</a></li>
-      <li><a data-8b-placeholder="email" class="m-link" href="mailto:hello@merge.example">hello@merge.example</a></li>
+      <li><a data-site-placeholder="email" class="m-link" href="mailto:hello@merge.example">hello@merge.example</a></li>
       <li><a class="m-link" href="#opening">Back to the top</a></li>
     </ul>
   </div>
@@ -1392,14 +1385,14 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 
 
 
-<script data-8b-part="8b">
+<script data-site-part="8b">
 (() => {
 const root = document.documentElement;
 const live = matchMedia('(prefers-reduced-motion: no-preference)').matches
 && CSS.supports('animation-timeline: view()') && CSS.supports('order: sibling-index()');
 const ready = fn => document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', fn, { once: true }) : fn();
 const sheet = css => { const s = new CSSStyleSheet(); s.replaceSync(css); document.adoptedStyleSheets = [...document.adoptedStyleSheets, s]; };
-const guard = (name, fn) => { try { fn(); } catch (error) { console.error(`[8b] ${name} failed`, error); } };
+const guard = (name, fn) => { try { fn(); } catch (error) { console.error(`[site] ${name} failed`, error); } };
 const measures = new Set();
 let queued = false;
 const measure = fn => { measures.add(fn); guard('measure', fn); };
@@ -1414,17 +1407,17 @@ let settled;
 window.motionReady = new Promise(resolve => { settled = resolve; });
 
 ready(() => {
-if (live) guard('copies', () => document.querySelectorAll('[data-8b-copies]').forEach(element => {
-const [count, mode] = element.getAttribute('data-8b-copies').trim().split(/\s+/);
+if (live) guard('copies', () => document.querySelectorAll('[data-site-copies]').forEach(element => {
+const [count, mode] = element.getAttribute('data-site-copies').trim().split(/\s+/);
 const n = Math.max(0, parseInt(count, 10) || 0);
 const sources = mode === 'children' ? [...element.children] : [element];
 const clean = copy => {
-copy.removeAttribute('data-8b-copies');
+copy.removeAttribute('data-site-copies');
 copy.setAttribute('aria-hidden', 'true');
 copy.setAttribute('inert', '');
 copy.classList.add('is-copy');
 [copy, ...copy.querySelectorAll('[id]')].forEach(node => node.removeAttribute('id'));
-[copy, ...copy.querySelectorAll('[data-8b-box]')].forEach(node => node.removeAttribute('data-8b-box'));
+[copy, ...copy.querySelectorAll('[data-site-box]')].forEach(node => node.removeAttribute('data-site-box'));
 copy.querySelectorAll('img').forEach(img => { img.alt = ''; img.removeAttribute('fetchpriority'); });
 if (copy.tagName === 'IMG') { copy.alt = ''; copy.removeAttribute('fetchpriority'); }
 };
@@ -1442,15 +1435,15 @@ document.fonts.ready.then(remeasure);
 addEventListener('load', remeasure);
 
 guard('box', () => {
-const boxes = [...document.querySelectorAll('[data-8b-box]')];
+const boxes = [...document.querySelectorAll('[data-site-box]')];
 measure(() => {
 const writes = [[root, '--doc-h', root.scrollHeight + 'px']], bases = new Map();
 for (const element of boxes) {
-const section = element.closest('[data-8b-section]') || root;
+const section = element.closest('[data-site-section]') || root;
 if (!bases.has(section)) bases.set(section, box(section));
 const own = box(element), base = bases.get(section);
 const values = { x: own.x - base.x, y: own.y - base.y, px: own.x, py: own.y, w: own.w, h: own.h, cw: element.clientWidth, ch: element.clientHeight, sw: element.scrollWidth, sh: element.scrollHeight };
-for (const token of element.getAttribute('data-8b-box').trim().split(/\s+/)) {
+for (const token of element.getAttribute('data-site-box').trim().split(/\s+/)) {
 const [name, where] = token.split('@');
 const target = where === 'section' ? section : where === 'html' ? root : element;
 for (const [key, value] of Object.entries(values)) {
@@ -1490,8 +1483,8 @@ if (!running) { running = true; last = performance.now(); requestAnimationFrame(
 });
 
 if (live) guard('enter', () => {
-const at = element => { const own = parseFloat(element.getAttribute('data-8b-enter')); return own >= 0 && own <= 100 ? own / 100 : 0.88; };
-let pending = [...document.querySelectorAll('[data-8b-motion]')].map(element => ({ element, y: 0, at: at(element), back: /\btoggle\b/.test(element.getAttribute('data-8b-enter')) }));
+const at = element => { const own = parseFloat(element.getAttribute('data-site-enter')); return own >= 0 && own <= 100 ? own / 100 : 0.88; };
+let pending = [...document.querySelectorAll('[data-site-motion]')].map(element => ({ element, y: 0, at: at(element), back: /\btoggle\b/.test(element.getAttribute('data-site-enter')) }));
 let checking = false;
 const check = () => {
 checking = false;
@@ -1503,11 +1496,11 @@ addEventListener('scroll', queue, { passive: true });
 });
 
 if (live) guard('split', () => {
-sheet('[data-8b-split=lines]>.line{display:block;overflow:clip;padding-block:.12em;margin-block:-.12em}[data-8b-split=lines]>.line:not(:last-child){margin-bottom:0}[data-8b-split=lines]>.line+.line{margin-top:-.24em}.line+.line>.line__in{text-indent:0}:where(h1,h2,h3,h4,h5,h6,p,div,blockquote,figcaption,dd,dt):where([data-8b-split="lines"]:has(>.line)){display:flow-root}.line__in{display:block}.kit-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}');
+sheet('[data-site-split=lines]>.line{display:block;overflow:clip;padding-block:.12em;margin-block:-.12em}[data-site-split=lines]>.line:not(:last-child){margin-bottom:0}[data-site-split=lines]>.line+.line{margin-top:-.24em}.line+.line>.line__in{text-indent:0}:where(h1,h2,h3,h4,h5,h6,p,div,blockquote,figcaption,dd,dt):where([data-site-split="lines"]:has(>.line)){display:flow-root}.line__in{display:block}.kit-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}');
 const sources = new WeakMap(), widths = new WeakMap(), segmenter = new Intl.Segmenter(undefined, { granularity: 'grapheme' });
 const span = (className, text) => { const element = document.createElement('span'); element.className = className; if (text != null) element.textContent = text; return element; };
 const split = element => {
-const mode = element.getAttribute('data-8b-split'), again = sources.has(element);
+const mode = element.getAttribute('data-site-split'), again = sources.has(element);
 if (again) element.innerHTML = sources.get(element); else sources.set(element, element.innerHTML);
 const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT), texts = [];
 while (walker.nextNode()) texts.push(walker.currentNode);
@@ -1554,22 +1547,22 @@ busy = true;
 setTimeout(() => { guard('split', () => split(element)); busy = false; drain(); }, 0);
 };
 const near = new IntersectionObserver(entries => entries.forEach(entry => { if (!entry.isIntersecting) return; near.unobserve(entry.target); pending.push(entry.target); drain(); }), { rootMargin: '100% 0px' });
-document.fonts.ready.then(() => document.querySelectorAll('[data-8b-split]').forEach(element => near.observe(element)));
-measures.add(() => document.querySelectorAll('[data-8b-split="lines"]').forEach(element => { if (sources.has(element) && widths.get(element) !== element.clientWidth) { pending.push(element); drain(); } }));
+document.fonts.ready.then(() => document.querySelectorAll('[data-site-split]').forEach(element => near.observe(element)));
+measures.add(() => document.querySelectorAll('[data-site-split="lines"]').forEach(element => { if (sources.has(element) && widths.get(element) !== element.clientWidth) { pending.push(element); drain(); } }));
 });
 
 if (live) guard('loops', () => {
-sheet('[data-8b-off],[data-8b-off]::before,[data-8b-off]::after{animation-play-state:paused!important}');
+sheet('[data-site-off],[data-site-off]::before,[data-site-off]::after{animation-play-state:paused!important}');
 const seen = new Set(), loops = new Map(), started = new Set();
 let looking = false;
 const watch = new IntersectionObserver(entries => {
 entries.forEach(entry => entry.isIntersecting ? seen.add(entry.target) : seen.delete(entry.target));
-loops.forEach((section, element) => element.toggleAttribute('data-8b-off', !seen.has(element) && !seen.has(section)));
+loops.forEach((section, element) => element.toggleAttribute('data-site-off', !seen.has(element) && !seen.has(section)));
 });
 const look = animations => animations.forEach(animation => {
 const element = animation.effect?.target;
 if (!element || loops.has(element) || animation.timeline !== document.timeline || animation.effect.getTiming().iterations !== Infinity) return;
-const section = element.closest('[data-8b-section],section,header,footer') || element;
+const section = element.closest('[data-site-section],section,header,footer') || element;
 loops.set(element, section); watch.observe(element); watch.observe(section);
 });
 look(document.getAnimations());
@@ -1580,10 +1573,10 @@ if (!looking) { looking = true; requestAnimationFrame(() => { looking = false; s
 }, true);
 });
 
-document.querySelectorAll('[data-8b-bar~="hide"]').forEach(bar => guard('bar', () => {
+document.querySelectorAll('[data-site-bar~="hide"]').forEach(bar => guard('bar', () => {
 let after = 0, last = scrollY, travel = 0, frame = 0;
 measure(() => {
-const value = (bar.getAttribute('data-8b-bar-after') || '0px').trim();
+const value = (bar.getAttribute('data-site-bar-after') || '0px').trim();
 if (/h$/.test(value)) after = parseFloat(value) * bar.offsetHeight;
 else if (/px$|^\d/.test(value)) after = parseFloat(value);
 else { const element = document.querySelector(value); after = element ? box(element).y + element.offsetHeight - bar.offsetHeight : 0; }
@@ -1592,14 +1585,14 @@ const update = () => {
 frame = 0;
 const y = scrollY, dy = y - last;
 last = y;
-if (y <= after || document.querySelector(':popover-open')) { bar.removeAttribute('data-8b-hidden'); travel = 0; return; }
+if (y <= after || document.querySelector(':popover-open')) { bar.removeAttribute('data-site-hidden'); travel = 0; return; }
 if (Math.sign(dy) !== Math.sign(travel)) travel = 0;
 travel += dy;
-if (travel > 6) bar.setAttribute('data-8b-hidden', '');
-else if (travel < -6) bar.removeAttribute('data-8b-hidden');
+if (travel > 6) bar.setAttribute('data-site-hidden', '');
+else if (travel < -6) bar.removeAttribute('data-site-hidden');
 };
 addEventListener('scroll', () => { if (!frame) frame = requestAnimationFrame(update); }, { passive: true });
-bar.addEventListener('focusin', () => bar.removeAttribute('data-8b-hidden'));
+bar.addEventListener('focusin', () => bar.removeAttribute('data-site-hidden'));
 update();
 }));
 
